@@ -97,6 +97,16 @@ These paths retain the current nested layout rather than restructuring published
 
 **Start here:** [Step-by-step reproduction guide](docs/REPRODUCIBILITY.md) · [Input files and dataset provenance](docs/DATA_AND_INPUTS.md) · [Published results vs. reruns](docs/RESULTS_AND_LIMITATIONS.md).
 
+
+### Real Clinical Dataset — Sepsis 2019
+
+In addition to the synthetic hypertension dataset used in the two published papers, this MSc thesis extends the clustering and cluster-aware retrieval-augmented generation (RAG) framework to the real-world PhysioNet/Computing in Cardiology Challenge 2019 Sepsis dataset. The processed cohort contains 40,336 ICU patients and 1,552,210 patient-hour observations from two hospital systems.
+
+The dataset documentation explains the original data structure, clinical variables, patient-hour organization, missing-value handling, construction of modified NEWS2-based risk categories, feature selection, imputation, normalization, and preparation of cluster-specific evidence for RAG. It also describes data provenance, methodological limitations, and reproducibility considerations.
+
+**[Read the Sepsis 2019 Dataset Structure and Preprocessing Guide](docs/REAL_DATASET_SEPSIS2019.md)**
+  
+
 ### Quick start
 
 ```bash
